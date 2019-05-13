@@ -2,9 +2,9 @@ This repository will contain modded TERA `gpk` files related to main ingame wind
 
 ## Troubleshooting and FAQs
 - **My skill bar is gone! What do?**
-  - [READ.](https://github.com/Foglio1024/tera-modern-ui/wiki/Home#skill-window)
-  - [THE.](https://github.com/Foglio1024/tera-modern-ui/wiki/Home#skill-window)
-  - [WIKI.](https://github.com/Foglio1024/tera-modern-ui/wiki/Home#skill-window)
+  - **[READ.](https://github.com/Foglio1024/tera-modern-ui/wiki/Home#skill-window)**
+  - **[THE.](https://github.com/Foglio1024/tera-modern-ui/wiki/Home#skill-window)**
+  - **[WIKI.](https://github.com/Foglio1024/tera-modern-ui/wiki/Home#skill-window)**
 
 - **I installed the mods using TERA Toolbox but I don't see any changes.**
   - There are some incompatibility issues with some other client mods. The most reported one is **fps-pack**.
@@ -27,7 +27,6 @@ This repository will contain modded TERA `gpk` files related to main ingame wind
 - Go to `TERA/Client/S1Game/CookedPC` and create a `_restyle` folder (or any name, as long as it has `_` as prefix). If you're already using other mods or TCC gpks for UI removal, you can use that same folder (usually `_S1UI`).
 - Download the gpks you want and drop them in there.
 
----
 ## Screenshots and downloads
 ### Inventory
 
