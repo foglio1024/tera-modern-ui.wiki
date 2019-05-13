@@ -1,6 +1,6 @@
 This repository will contain modded TERA `gpk` files related to main ingame windows with a new modern style, similar to the UI revamp which came with patch 75. These files will be subject to updates for tweaks and adjustments.
 
-## Troubleshooting and FAQs
+# Troubleshooting and FAQs
 - **My skill bar is gone! What do?**
   - **[READ.](https://github.com/Foglio1024/tera-modern-ui/wiki/Home#skill-window)**
   - **[THE.](https://github.com/Foglio1024/tera-modern-ui/wiki/Home#skill-window)**
@@ -18,7 +18,7 @@ This repository will contain modded TERA `gpk` files related to main ingame wind
    LIGHT_TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0,MinMagFilter=aniso,MipFilter=point)
    TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0)
    ```
-## Installation
+# Installation
 ### Automated installation
 - These mods are now supported by [TERA Toolbox](https://github.com/tera-toolbox/tera-toolbox#tera-toolbox) as "client mods" (you can find them in the `Get More Mods` tab). This method of installing them will take care about dependencies and will provide automatic updates whenever there are changes and fixes to the packages.
 
@@ -27,7 +27,7 @@ This repository will contain modded TERA `gpk` files related to main ingame wind
 - Go to `TERA/Client/S1Game/CookedPC` and create a `_restyle` folder (or any name, as long as it has `_` as prefix). If you're already using other mods or TCC gpks for UI removal, you can use that same folder (usually `_S1UI`).
 - Download the gpks you want and drop them in there.
 
-## Screenshots and downloads
+# Screenshots and downloads
 ### Inventory
 
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508589384677851137/unknown.png)
